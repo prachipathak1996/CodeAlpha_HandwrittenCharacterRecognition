@@ -1,0 +1,6 @@
+keras>=3.0
+jax
+numpy
+matplotlib
+scikit-learn
+Pillow
